@@ -1,4 +1,4 @@
-# Mario Seguamé | Backend Developer Portfolio
+# Mario Gabriel Gomez Seguame | Backend Developer Portfolio
 
 ## About Me
 
@@ -59,7 +59,7 @@ I collaborate in Scrum teams, participate in sprint ceremonies, and contribute t
 
 ## Contact
 
-- **LinkedIn:** _Add your LinkedIn URL here_
-- **GitHub:** _Add your GitHub URL here_
-- **Email:** _Add your professional email here_
+- **LinkedIn:** _www.linkedin.com/in/mariogomezseguame_
+- **GitHub:** _https://github.com/Mario-GGS_
+- **Email:** _mariogmez12345@gmail.com_
 
